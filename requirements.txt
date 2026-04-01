@@ -1,0 +1,6 @@
+fastapi
+SQLAlchemy
+pydantic
+pytest
+pydantic-settings
+httpx
